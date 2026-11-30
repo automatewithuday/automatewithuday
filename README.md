@@ -86,8 +86,6 @@ Rules across all of them: bring your own keys, no tool contracts, no fabricated 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=automatewithuday&show_icons=true&bg_color=1c1c1c&title_color=ff5f3b&icon_color=ff5f3b&text_color=f0efe3&hide_border=true&count_private=true&rank_icon=github" />
 <img height="170" src="https://streak-stats.demolab.com?user=automatewithuday&background=1c1c1c&ring=ff5f3b&fire=ff5f3b&currStreakLabel=ff5f3b&currStreakNum=f0efe3&sideNums=f0efe3&sideLabels=f0efe3&dates=97958c&hide_border=true" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=automatewithuday&bg_color=1c1c1c&color=f0efe3&line=ff5f3b&point=f0efe3&area=true&area_color=ff5f3b&hide_border=true" />
-
 <img width="100%" src="https://raw.githubusercontent.com/automatewithuday/automatewithuday/output/snake-dark.svg" />
 
 </div>
