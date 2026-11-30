@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:1c1c1c,60:1c1c1c,100:ff5f3b&height=260&section=header&text=Uday%20Kang&fontAlignY=36&fontSize=72&fontColor=f0efe3&animation=fadeIn&desc=GTM%20ENGINEER%20%E2%80%A2%20MARTECHS.IO%20%E2%80%A2%20OUTBOUND%20SYSTEMS%20THAT%20BOOK%20MEETINGS&descAlignY=60&descSize=14&descColor=ff5f3b" />
+<img width="100%" src="https://raw.githubusercontent.com/automatewithuday/automatewithuday/main/assets/header.svg" alt="Uday Kang, GTM engineer, martechs.io" />
 
 <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=2600&pause=700&color=FF5F3B&center=true&vCenter=true&width=720&lines=Signal-based+outbound.;Programmatic+ABM.;58+GTM+skills+for+Claude+Code%2C+Codex+and+Cursor.;Bring+your+own+keys.+No+fabricated+data.;Every+number+here+comes+from+a+logged+run." alt="typing" />
 
