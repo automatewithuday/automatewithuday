@@ -21,6 +21,8 @@
 
 GTM engineer. I build outbound systems that book meetings, then open source the reusable parts.
 
+The account-based side of that work is Martechs' [programmatic ABM](https://martechs.io/programmatic-abm) service: display, video and CTV matched to named accounts, run alongside outreach.
+
 10+ years in B2B lead gen. Started as a cold caller. Built an agency in 2018, ran execution for a media agency and grew that team to 75+, then left to build [martechs.io](https://martechs.io/?utm_source=github&utm_medium=social&utm_campaign=profile): signal-based outbound and programmatic ABM for mid-market and enterprise teams in the US, UK and DACH.
 
 Last 12 months, across clients: 2,700+ demos booked for a payroll company, $250K of pipeline reactivated for one enterprise account, $30K new MRR for a retail trading company. 100+ B2B teams served.
